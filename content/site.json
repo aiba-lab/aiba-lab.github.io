@@ -1,0 +1,11 @@
+{
+  "name": "AI馬（あいば）",
+  "handle": "@aiba_lab",
+  "tagline": "AIで遊ぶ、動物系大学生",
+  "bio": "カメを研究している動物系の大学生です。AI のチーム（Claude・Gemini・Antigravity）と一緒に、ゲームや 3D プリントの骨格標本を作っています。できたものと、AI の使い方をここに置いていきます。",
+  "url": "https://aiba-lab.github.io/",
+  "links": [
+    {"label": "X", "sub": "いちばん更新してます・連絡はこちらの DM へ", "url": "https://x.com/aiba_lab", "main": true},
+    {"label": "BOOTH", "sub": "3D プリントの骨格標本", "url": "https://aiba-lab.booth.pm/"}
+  ]
+}
