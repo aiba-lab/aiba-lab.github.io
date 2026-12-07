@@ -110,3 +110,21 @@ footer .small { font-size: 12px; }
   .notes time { grid-row: auto; }
   .link { min-width: 0; width: 100%; }
 }
+
+/* 検索 */
+.bar nav .sbtn { font-size: 15px; }
+.search input[type=search] {
+  width: 100%; font: inherit; font-size: 18px; padding: 12px 16px; border-radius: 14px;
+  border: 2px solid var(--line); background: var(--paper); color: var(--ink); outline: none;
+}
+.search input[type=search]:focus { border-color: var(--accent); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.chips button { font: inherit; font-size: 13px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--chip); color: var(--soft); cursor: pointer; }
+.chips button:hover { color: var(--ink); border-color: var(--accent); }
+.results { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--line); }
+.results a { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; row-gap: 2px; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.results .kind { font-size: 12px; padding: 0 8px; border-radius: 999px; background: var(--chip); color: var(--accent); align-self: center; }
+.results time { font-size: 13px; color: var(--soft); align-self: center; }
+.results strong, .results .snip { grid-column: 1 / -1; }
+.results .snip { font-size: 14px; color: var(--soft); line-height: 1.7; }
+mark { background: color-mix(in srgb, var(--accent) 28%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; }

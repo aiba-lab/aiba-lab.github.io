@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>検索 ｜ AI馬（あいば）</title>
+<meta name="description" content="作品・AI 活用術・あいばログをまとめて検索。">
+<meta property="og:title" content="検索 ｜ AI馬（あいば）">
+<meta property="og:description" content="作品・AI 活用術・あいばログをまとめて検索。">
+<meta property="og:image" content="https://aiba-lab.github.io/assets/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@aiba_lab">
+<link rel="icon" href="assets/img/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="bar"><a class="brand" href="index.html"><img src="assets/img/avatar.jpg" alt="">AI馬（あいば）</a>
+<nav><a href="index.html#works">作品</a><a href="notes/index.html">AI 活用術</a><a href="logs/index.html">ログ</a><a class="sbtn" href="search.html" aria-label="検索">🔍</a><a class="xbtn" href="https://x.com/aiba_lab">X</a></nav></header>
+<main><section class="search"><h1 class="page-title">検索</h1>
+<p class="lead">作品・AI 活用術・あいばログの中身を、全部まとめて探せます。言葉をスペースで区切ると、全部を含むものだけ出ます。</p>
+<input id="q" type="search" placeholder="例：Gemini　釣り　12.07" autocomplete="off" autofocus>
+<p class="chips"><button type="button">Gemini</button><button type="button">Claude</button><button type="button">ソレイア諸島</button><button type="button">釣り</button><button type="button">3Dプリント</button><button type="button">T3 Code</button></p>
+<p id="count" class="meta"></p><ul id="results" class="results"></ul></section>
+<script src="assets/search.js" defer></script></main>
+<footer><p>連絡は <a href="https://x.com/aiba_lab">X（@aiba_lab）</a> の DM へどうぞ。</p><p class="small">© 2026 AI馬（あいば）</p></footer>
+</body>
+</html>
